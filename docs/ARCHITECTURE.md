@@ -57,3 +57,7 @@ Ready-to-use pipeline YAML files demonstrating common patterns: basic CI/CD, mod
 3. Agent consults detailed references for syntax/patterns
 4. Agent uses examples as templates for new pipelines
 5. validate-pipeline.sh verifies generated YAML
+
+## Decision records
+
+- [Selecting evidence from failed Concourse builds](decisions/concourse-failure-evidence.md) (proposed)
