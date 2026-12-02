@@ -25,7 +25,10 @@ kept the exit status and numbered running-step, error and failure-status lines.
 Each variant used the same two anonymized excerpts twice, in counterbalanced
 order. A fresh Claude Code 2.1.334 process (`claude-haiku-5-5`, low effort,
 prompt cache disabled) ran Bash and could request the original excerpt.
-Initial output counts use `o200k_base`. Task totals sum provider-reported fresh
+Initial output counts use `o200k_base` on the diagnostic command's stdout,
+including the newline its print call appends. The two source excerpts measured
+265 and 16 tokens, or 266 and 17 when printed. Two runs of each therefore
+produced 566 initial output tokens. Task totals sum provider-reported fresh
 input and output across all four attempts, including follow-up reads. Cost per
 exact answer divides that total by answers meeting the field-level contract.
 
@@ -38,8 +41,8 @@ exact answer divides that total by answers meeting the field-level contract.
 
 ## Consequences and review criteria
 
-- **Native selection.** On individual excerpts the initial text fell from 265
-  to 68 tokens and from 16 to 13. All four selected answers included the
+- **Native selection.** On individual excerpts the initial stdout fell from
+  266 to 68 tokens and from 17 to 13. All four selected answers included the
   required facts, but only three met the exact field contract. Revisit when
   full logs are available for additional failures with different causes and
   an ambiguous case. Compare against direct inspection on held-out builds.
