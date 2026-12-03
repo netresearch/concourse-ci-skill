@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 #
 # Behaviour tests for Build/Scripts/check-plugin-version.sh, which the
 # pre-push hook runs to compare .claude-plugin/plugin.json with the version in

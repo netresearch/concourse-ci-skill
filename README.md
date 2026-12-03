@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 
 # Concourse CI Skill
 
@@ -32,7 +32,7 @@
 
 ### Marketplace (Recommended)
 
-Add the [Netresearch marketplace](https://github.com/netresearch/claude-code-marketplace) once, then browse and install skills:
+Add the [Lufox marketplace](https://github.com/netresearch/claude-code-marketplace) once, then browse and install skills:
 
 ```bash
 # Claude Code
@@ -192,7 +192,7 @@ New or changed behaviour in a script needs a test case in `tests/` in the same p
 
 ## Governance and policies
 
-This repository follows the Netresearch organisation policies:
+This repository follows the Lufox organisation policies:
 
 - [Governance](https://github.com/netresearch/.github/blob/main/GOVERNANCE.md): who decides, how changes are accepted, and how disputes are resolved.
 - [Roadmap](https://github.com/netresearch/.github/blob/main/ROADMAP.md): planned and excluded work for the coming year.
@@ -211,8 +211,5 @@ This project uses split licensing:
 - **Content** (skill definitions, documentation, references): [CC-BY-SA-4.0](LICENSE-CC-BY-SA-4.0)
 
 See the individual license files for full terms.
-## Author
 
-**Netresearch DTT GmbH**
-- Website: [netresearch.de](https://www.netresearch.de/)
-- GitHub: [@netresearch](https://github.com/netresearch)
+Copyright (c) 2025-2026 [Lufox Digital GmbH](https://www.lufox.de/)
