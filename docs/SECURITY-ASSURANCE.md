@@ -3,7 +3,7 @@
 
 # Security Assurance Case
 
-This document states what users of the Concourse CI skill can and cannot expect in terms of security, and argues why the project meets those expectations. Each claim names the file that implements it. Vulnerabilities are reported privately as described in the organisation's [security policy](https://github.com/netresearch/.github/blob/main/SECURITY.md).
+This document states what users of the Concourse CI skill can and cannot expect in terms of security, and argues why the project meets those expectations. Each claim names the file that implements it. Vulnerabilities are reported privately as described in the organisation's [security policy](https://github.com/lufox-digital/.github/blob/main/SECURITY.md).
 
 ## What the project ships
 
@@ -41,7 +41,7 @@ This document states what users of the Concourse CI skill can and cannot expect 
 | The repository holds no secrets. | Betterleaks scans every push to `main` and every pull request to `main`. | `.github/workflows/security.yml` |
 | CI cannot be steered by pull request content (CWE-94). | Workflows start with `permissions: {}` and grant each job only the scopes its reusable workflow needs. No workflow in this repository has a `run:` step that expands event data. The two `pull_request_target` workflows only call reusables that label or merge and do not check out pull request code. zizmor analyses the workflows. | `.github/workflows/*.yml`, `security.yml` (zizmor job) |
 | Dependencies and code are scanned (OWASP A06:2021). | Composer Audit, dependency review and Opengrep run on pull requests; Renovate proposes updates, including for pre-commit hooks. | `security.yml`, `renovate.json` |
-| Releases can be verified. | Releases run only from tags. The release reusable checks that the tag is annotated and signed, publishes `SHA256SUMS.txt` signed with Cosign (keyless) and attests build provenance for the archives. | `.github/workflows/release.yml`, [skill-repo-skill `release.yml`](https://github.com/netresearch/skill-repo-skill/blob/main/.github/workflows/release.yml) |
+| Releases can be verified. | Releases run only from tags. The release reusable checks that the tag is annotated and signed, publishes `SHA256SUMS.txt` signed with Cosign (keyless) and attests build provenance for the archives. | `.github/workflows/release.yml`, [skill-repo-skill `release.yml`](https://github.com/lufox-digital/skill-repo-skill/blob/main/.github/workflows/release.yml) |
 
 ## Secure design principles applied
 

@@ -29,7 +29,7 @@
         "claude-code"
     ],
     "support": {
-        "issues": "https://github.com/netresearch/concourse-ci-skill/issues",
-        "source": "https://github.com/netresearch/concourse-ci-skill"
+        "issues": "https://github.com/lufox-digital/concourse-ci-skill/issues",
+        "source": "https://github.com/lufox-digital/concourse-ci-skill"
     }
 }

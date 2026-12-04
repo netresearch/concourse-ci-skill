@@ -7,7 +7,7 @@ license: "(MIT AND CC-BY-SA-4.0)"
 compatibility: "Requires fly CLI, yq."
 metadata:
   version: "1.11.8"
-  repository: "https://github.com/netresearch/concourse-ci-skill"
+  repository: "https://github.com/lufox-digital/concourse-ci-skill"
   author: "Lufox Digital GmbH"
 allowed-tools:
   - "Bash(fly:*)"
