@@ -5,7 +5,7 @@
 
 [![Claude Code Compatible](https://img.shields.io/badge/Claude%20Code-Compatible-blue?logo=anthropic)](https://claude.ai)
 [![License](https://img.shields.io/badge/License-MIT%20%2B%20CC--BY--SA--4.0-blue.svg)](#license)
-[![Release](https://img.shields.io/github/v/release/netresearch/concourse-ci-skill?sort=semver)](https://github.com/netresearch/concourse-ci-skill/releases)
+[![Release](https://img.shields.io/github/v/release/lufox-digital/concourse-ci-skill?sort=semver)](https://github.com/lufox-digital/concourse-ci-skill/releases)
 
 **Agent Skill** for expert Concourse CI pipeline development, optimization, and troubleshooting.
 
@@ -32,11 +32,11 @@
 
 ### Marketplace (Recommended)
 
-Add the [Lufox marketplace](https://github.com/netresearch/claude-code-marketplace) once, then browse and install skills:
+Add the [Lufox marketplace](https://github.com/lufox-digital/claude-code-marketplace) once, then browse and install skills:
 
 ```bash
 # Claude Code
-/plugin marketplace add netresearch/claude-code-marketplace
+/plugin marketplace add lufox-digital/claude-code-marketplace
 /plugin install concourse-ci@netresearch-claude-code-marketplace
 ```
 
@@ -46,7 +46,7 @@ Since Claude Code 2.1.157 a plugin directory under your personal skills director
 
 ```bash
 mkdir -p ~/.claude/skills
-git clone https://github.com/netresearch/concourse-ci-skill.git \
+git clone https://github.com/lufox-digital/concourse-ci-skill.git \
   ~/.claude/skills/concourse-ci
 ```
 
@@ -57,17 +57,17 @@ It loads as `concourse-ci@skills-dir` on the next session. Update with `git -C ~
 Install with any [Agent Skills](https://agentskills.io)-compatible agent:
 
 ```bash
-npx skills add https://github.com/netresearch/concourse-ci-skill --skill concourse-ci
+npx skills add https://github.com/lufox-digital/concourse-ci-skill --skill concourse-ci
 ```
 
 ### Download Release
 
-Download the [latest release](https://github.com/netresearch/concourse-ci-skill/releases/latest) and extract to your agent's skills directory.
+Download the [latest release](https://github.com/lufox-digital/concourse-ci-skill/releases/latest) and extract to your agent's skills directory.
 
 ### Git Clone
 
 ```bash
-git clone https://github.com/netresearch/concourse-ci-skill.git
+git clone https://github.com/lufox-digital/concourse-ci-skill.git
 ```
 
 ### Composer (PHP Projects)
@@ -76,7 +76,7 @@ git clone https://github.com/netresearch/concourse-ci-skill.git
 composer require netresearch/concourse-ci-skill
 ```
 
-Requires [netresearch/composer-agent-skill-plugin](https://github.com/netresearch/composer-agent-skill-plugin).
+Requires [netresearch/composer-agent-skill-plugin](https://github.com/lufox-digital/composer-agent-skill-plugin).
 
 ### npm (Node Projects)
 
@@ -86,7 +86,7 @@ npm install --save-dev \
   github:netresearch/concourse-ci-skill
 ```
 
-Requires [@netresearch/agent-skill-coordinator](https://github.com/netresearch/node-agent-skill-coordinator), which discovers the skill in `node_modules` and registers it in `AGENTS.md` via a `postinstall` hook. For pnpm, also allowlist the coordinator's postinstall:
+Requires [@netresearch/agent-skill-coordinator](https://github.com/lufox-digital/node-agent-skill-coordinator), which discovers the skill in `node_modules` and registers it in `AGENTS.md` via a `postinstall` hook. For pnpm, also allowlist the coordinator's postinstall:
 
 ```json
 {
@@ -194,11 +194,11 @@ New or changed behaviour in a script needs a test case in `tests/` in the same p
 
 This repository follows the Lufox organisation policies:
 
-- [Governance](https://github.com/netresearch/.github/blob/main/GOVERNANCE.md): who decides, how changes are accepted, and how disputes are resolved.
-- [Roadmap](https://github.com/netresearch/.github/blob/main/ROADMAP.md): planned and excluded work for the coming year.
-- [Handling of dependency and code analysis findings](https://github.com/netresearch/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings): thresholds, deadlines and exceptions for dependency and static-analysis findings.
-- [Secret management](https://github.com/netresearch/.github/blob/main/SECURITY.md#secret-management): how CI and release credentials are stored, accessed and rotated.
-- [Access roster](https://github.com/netresearch/.github/blob/main/docs/access-roster.md): the accounts that can change code, settings or releases of this repository, with their access level.
+- [Governance](https://github.com/lufox-digital/.github/blob/main/GOVERNANCE.md): who decides, how changes are accepted, and how disputes are resolved.
+- [Roadmap](https://github.com/lufox-digital/.github/blob/main/ROADMAP.md): planned and excluded work for the coming year.
+- [Handling of dependency and code analysis findings](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings): thresholds, deadlines and exceptions for dependency and static-analysis findings.
+- [Secret management](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#secret-management): how CI and release credentials are stored, accessed and rotated.
+- [Access roster](https://github.com/lufox-digital/.github/blob/main/docs/access-roster.md): the accounts that can change code, settings or releases of this repository, with their access level.
 - [Security assurance case](docs/SECURITY-ASSURANCE.md): threat model, trust boundaries and countermeasures for this skill.
 
 Every pull request to `main` runs these security checks (`.github/workflows/security.yml`): dependency review, Composer Audit, Opengrep (static analysis), Betterleaks (secret scanning), zizmor (workflow analysis) and CodeQL (analysis of the GitHub Actions workflows).
